@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Home | Modular JS App</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- IMPORTANT: file is styles.css in the SAME folder as index.html -->
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Navbar will be injected here by home.js -->
+  <div id="navbar"></div>
+
+  <main class="main">
+    <h1>Welcome to the Modular JavaScript App</h1>
+    <p>
+      This project demonstrates ES Modules, localStorage-based authentication, and a protected Todos page.
+    </p>
+    <ul>
+      <li>Signup &amp; Login using <code>localStorage</code></li>
+      <li>Todos page accessible only after login</li>
+      <li>Todos fetched from JSONPlaceholder API</li>
+    </ul>
+  </main>
+
+  <!-- Footer will be injected here by home.js -->
+  <div id="footer"></div>
+
+  <!-- IMPORTANT: this must be at the END of body -->
+  <script type="module" src="./js/home.js"></script>
+</body>
+</html>
